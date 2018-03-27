@@ -1,7 +1,7 @@
 # Collection Wiki
 
 ## Documentation
-[Version 1 Docs](https://github.com/mstevz/collection/wiki/Documentation)
+[Version v1.0.0 Documentation](https://github.com/mstevz/collection/wiki/Documentation)
 
 ## Bug report
 If you find any bug please create a <b>new issue</b> and give you as <b>many details</b> as you can provide, such as:
