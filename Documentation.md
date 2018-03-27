@@ -29,8 +29,8 @@ The usage is very simple and straightfoward, lets see:
     * [serialize()](https://github.com/mstevz/collection/wiki/Documentation#serialize-function)
     * [unserialize()](https://github.com/mstevz/collection/wiki/Documentation#unserialize-function)
 * [Json](https://github.com/mstevz/collection/wiki/Documentation#json)
-    * [toJson()](https://github.com/mstevz/collection/wiki/Documentation#toJson-function)
-    * [fromJson()](https://github.com/mstevz/collection/wiki/Documentation#fromJson-function)
+    * [toJson()](https://github.com/mstevz/collection/wiki/Documentation#tojson-function)
+    * [fromJson()](https://github.com/mstevz/collection/wiki/Documentation#fromjson-function)
     * [php json_encode](https://github.com/mstevz/collection/wiki/Documentation#using-json_encode)
 
 ### _Declaration_
