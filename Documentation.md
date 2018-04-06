@@ -103,7 +103,7 @@ $friendsAge["franklin"] = 20;
 // With associative key access.
 $friendsAge->update("franklin", 20);
 
-// With index access.
+// With index access. update(index, value);
 $friendsAge->update(3, 48);
 ```
 
