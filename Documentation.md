@@ -16,6 +16,7 @@ The usage is very simple and straightfoward, lets see:
 * [Search](https://github.com/mstevz/collection/wiki/Documentation#search)
     * [Array operator]()
     * [get()](https://github.com/mstevz/collection/wiki/Documentation#get-function)
+    * [find()](https://github.com/mstevz/collection/wiki/Documentation#find-function)
     * [getAll()](https://github.com/mstevz/collection/wiki/Documentation#getall-function)
     * [indexOf()](https://github.com/mstevz/collection/wiki/Documentation#indexof-function)
     * [keyOf()](https://github.com/mstevz/collection/wiki/Documentation#keyof-function)
@@ -122,13 +123,25 @@ $friendsAge->get("franklin");
 // Using index.
 $friendsAge->get(1);
 ```
+##### ``` find ``` function
+```php
+/* This function accepts a callable with two parameters $key and $value. 
+   You can map the return with a boolean value to get specific value.
+*/
 
+$mySpecificValue = $friendsAge->find(function($key, $value){
+    return ($value == '20'); // returns the first value thats equals to '20'.
+});
+
+$mySpecificValue = $friendsAge->find(function($key, $value){
+    return ($key == 'earl' || $key == 'john'); // returns the first one of the two values.  
+});
+```
 ##### ``` getAll ``` function
 ```php
 // Returns an array with collection values.
 $valuesArray = $friendsAge->getAll();
 ```
-
 ##### ``` indexOf ``` function
 ```php
 // Returns the index of the given associative key.
@@ -139,7 +152,6 @@ $index = $friendsAge->indexOf("franklin");
 // Returns the associative key of the given index.
 $key = $friendsAge->keyOf(2);
 ```
-
 ##### ``` offsetExists ``` function
 ```php
 // Returns true or false if the offset exists.
@@ -178,7 +190,7 @@ $myReturnedValuesArray = $friendsAge->each(function($key, $value){
 
 ##### Using foreach
 ```php
-foreach($friedsAge as $friend => $age){
+foreach($friendsAge as $friend => $age){
     echo "{$friend} is {$age} old!";
 }
 ```
